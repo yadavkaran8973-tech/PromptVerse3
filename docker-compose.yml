@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  website:
+    build: .
+    ports:
+      - "3000:3000"
+
+  ai-service:
+    image: pytorch/pytorch:2.4.0-cuda12.1-cudnn9-runtime
+    ports:
+      - "8000:8000"
